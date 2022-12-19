@@ -21,3 +21,6 @@ Partial (1-33%): The DLDC is working on disaster recovery plan.
 
 : ID.RA-5: To what degree do you calculate the risks your unit's operations based on known threats, vulnerabilities and their presumed impacts and likelihoods?
 Yes. JRL A08 is locked and alarmed; it is behind a locked staff area after hours. Backup servers are at 1155.
+
+: ID.SC-4: To what degree do you assess your third-party vendors and document the degree to which they meet their contractual information security obligations?
+Partial (1-33%): The vendors we use are commonly used by other academic libraries. [Note to selves: Ex Libris, SAG Tamino, MarkLogic, Luna, rsync.net, LibAnswers, LibGuides, TIND IO, Atlas(?)]

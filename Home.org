@@ -17,7 +17,7 @@ L1: [[https://dldc.lib.uchicago.edu/][https://dldc.lib.uchicago.edu/]]
 L1: [[https://humanresources.uchicago.edu/fpg/handbook/][https://humanresources.uchicago.edu/fpg/handbook/]]
 
 : ID.RA-3: To what degree have you identified and documented possible threats to your unit's functions?
-Partial (1-33%): Working on disaster recovery plan.
+Partial (1-33%): The DLDC is working on disaster recovery plan.
 
 : ID.RA-5: To what degree do you calculate the risks your unit's operations based on known threats, vulnerabilities and their presumed impacts and likelihoods?
 Yes. JRL A08 is locked and alarmed; it is behind a locked staff area after hours. Backup servers are at 1155.

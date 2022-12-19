@@ -25,9 +25,13 @@
 * ILLiad (Atlas Systems)
 * meeScan (BinTech)
 * ReShare
+* OCLC (with Technical Services)
 
-: ?
+: Technical Services
 * Ex Libris SFX
-* Aeon (Atlas Systems)
-* OCLC
+* OCLC (with Access Services)
+
+: SCRC
+* Aeon (Atlas Systems) (with Access Services)
+
 

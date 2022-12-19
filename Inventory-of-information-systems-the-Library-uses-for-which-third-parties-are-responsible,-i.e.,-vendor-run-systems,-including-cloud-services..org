@@ -21,10 +21,10 @@
 * BePress
 
 : Access Services (?)
-* Ares (Atlas Systems)
+* Ares (Atlas Systems) (David Larsen or Clara Fehrenbach)
 * ILLiad (Atlas Systems)
-* meeScan (BinTech)
-* ReShare
+* meeScan (BinTech) (David Larsen or David Bottorff)
+* ReShare (integration with Atlas Systems for ILLiad, D. Larsen thinks)
 * OCLC (with Technical Services)
 
 : Technical Services
@@ -32,6 +32,6 @@
 * OCLC (with Access Services)
 
 : SCRC
-* Aeon (Atlas Systems) (with Access Services? Question out to David Larsen)
+* Aeon (Atlas Systems) (Catherine Uecker)
 
 

@@ -11,6 +11,7 @@
 * LibGuides
 
 : ILS
+* FOLIO
 
 : Digital Scholarship Center
 * TIND IO
@@ -19,8 +20,14 @@
 : Law Library
 * BePress
 
+: Access Services (?)
+* Ares (Atlas Systems)
+* ILLiad (Atlas Systems)
+* meeScan (BinTech)
+* ReShare
+
 : ?
 * Ex Libris SFX
-* Atlas
-* MeeScan
+* Aeon (Atlas Systems)
+* OCLC
 

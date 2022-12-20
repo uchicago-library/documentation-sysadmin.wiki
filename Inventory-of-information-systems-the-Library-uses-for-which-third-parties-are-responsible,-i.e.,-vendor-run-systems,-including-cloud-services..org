@@ -24,7 +24,7 @@
 * Ares (Atlas Systems) (David Larsen or Clara Fehrenbach)
 * ILLiad (Atlas Systems)
 * meeScan (BinTech) (David Larsen or David Bottorff)
-* ReShare (integration with Atlas Systems for ILLiad, D. Larsen thinks)
+* BorrowDirect ReShare (integration with Atlas Systems for ILLiad, D. Larsen thinks)
 * OCLC (with Technical Services)
 
 : Technical Services

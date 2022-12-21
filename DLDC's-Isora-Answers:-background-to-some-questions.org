@@ -2,7 +2,7 @@
 L1: [[https://uchicago.app.box.com/s/qx9u4iqowo9n9regslqu54lly047y7wc][https://uchicago.app.box.com/s/qx9u4iqowo9n9regslqu54lly047y7wc]]
 
 : ID.AM-4: To what degree do you maintain an inventory of information systems you use for which third-parties are responsible, i.e., vendor-run systems, including cloud services?
-Yes: TIND IO (knowledge.uchicago.edu); rsync.net; LibAnswers; LibGuides (guides.lib.uchicago.edu)
+Yes: https://uchicago.box.com/s/ntljgpp1g48xceq0kmnrm7557ebonabq
 
 : ID.AM-5B.1: Does your unit have policies, standards, and/or procedures that support your classification of the data you work with by criticality and business value?
 L1: [[https://humanresources.uchicago.edu/fpg/policies/600/p601.shtml][https://humanresources.uchicago.edu/fpg/policies/600/p601.shtml]]

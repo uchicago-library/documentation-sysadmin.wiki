@@ -24,3 +24,6 @@ Yes. JRL A08 is locked and alarmed; it is behind a locked staff area after hours
 
 : ID.SC-4: To what degree do you assess your third-party vendors and document the degree to which they meet their contractual information security obligations?
 Partial (1-33%): The vendors we use are commonly used by other academic libraries. [Note to selves: Ex Libris, SAG Tamino, MarkLogic, Luna, rsync.net, LibAnswers, LibGuides, TIND IO, Atlas, MeeScan, Omeka, BePress.]
+
+: PR.AT-5.1: Does your unit have policies, standards, and/or procedures that support members of your unit responsible for physical security and information security understanding their security responsibilities?
+L1: Formal policy exists. Physical security of DLDC servers. All servers are located in a secure server room or data center which are locked and alarmed. Alarms in the secure server room are monitored by campus security. Server room and data center keep entry logs.

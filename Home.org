@@ -1,1 +1,1 @@
-This page is being pointed to from [[https://uchicago-library.github.io/LibPattern/digital-collection-results.html][the DLDC system administration page on Loop.]]
+This page is being pointed to from [[https://loop.lib.uchicago.edu/departments/information-technology-and-digital-scholarship/digital-library-development-center/system-administration-documentation/][the DLDC system administration page on Loop.]]

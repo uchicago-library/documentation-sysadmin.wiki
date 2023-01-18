@@ -1,1 +1,3 @@
 This page is being pointed to from [[https://loop.lib.uchicago.edu/departments/information-technology-and-digital-scholarship/digital-library-development-center/system-administration-documentation/][the DLDC system administration page on Loop.]]
+
+System patching is done the first Friday of every month.

@@ -80,3 +80,12 @@ RC.CO-2.1: Does your unit have policies, standards, and/or procedures that suppo
 
 : All communications are handled by Library communications director.
 
+RC.CO-3.1: Does your unit have policies, standards, and/or procedures that support communicating recovery activities to unit stakeholders and other leadership as appropriate?
+
+: The DLDC maintains a list of stakeholders for each of the services it maintains. This list would be used in that instance.
+
+RC.IM-1.1: Does your unit have policies, standards, and/or procedures that support your incident recovery process incorporating lessons learned?
+
+: The DLDC incorporates lessons learned in a review of policies and procedures.
+
+

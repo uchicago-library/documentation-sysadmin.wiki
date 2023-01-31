@@ -28,6 +28,9 @@ Partial (1-33%): The vendors we use are commonly used by other academic librarie
 : PR.AT-5.1: Does your unit have policies, standards, and/or procedures that support members of your unit responsible for physical security and information security understanding their security responsibilities?
 L1: Formal policy exists. Physical security of DLDC servers. All servers are located in a secure server room or data center which are locked and alarmed. Alarms in the secure server room are monitored by campus security. Server room and data center keep entry logs.
 
+: PR.DS-5.1: Does your unit have policies, standards, and/or procedures that support employing protections against data leaks?
+The DLDC adopts the principle of least privilege for the systems it maintains.
+
 : PR.MA-1: To what degree do you maintain technology resources you manage on an appropriate schedule (e.g. well-understood patching scheduled) using industry-standard tools and best practices?
 
 Schedules are kept on an Outlook calendar. That patching is done on the first Friday of every month is documented in the DLDC's GitHub documentation pages.
@@ -38,4 +41,16 @@ Schedules are kept on an Outlook calendar. That patching is done on the first Fr
 
 : DE.DP-1.1: Does your unit have policies, standards, and/or procedures that support defining responsibilities for detection of cyber security events within your unit?
 
-The policy is stated on the DLDC's GitHub.
+: The policy is stated on the DLDC's GitHub.
+
+DE.DP-4.1: Does your unit have policies, standards, and/or procedures that support sharing event detection information appropriately?
+
+The DLDC communicates event detection information to sysadmin@lib.uchicago.edu and when appropriate copies winadmin@lib.uchicago.edu and security@uchicago.edu.
+
+RS.AN-2.1: Does your unit have policies, standards, and/or procedures that support having the personnel, resources, and processes to understand the scope and impact of cyber security incidents in your unit?
+
+: The DLDC coordinates with the University's Information Security team on cyber security incidents.
+
+RS.CO-1.1: Does your unit have policies, standards, and/or procedures that support staff knowing how to respond in the event of a cyber security incident?
+
+: In the event of a cyber-security event, the DLDC system administrators will email sysadmin@lib.uchicago.edu, winadmin@lib.uchicago.edu, and security@uchicago.edu with details.

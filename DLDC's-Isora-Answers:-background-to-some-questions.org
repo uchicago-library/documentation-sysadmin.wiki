@@ -54,3 +54,15 @@ RS.AN-2.1: Does your unit have policies, standards, and/or procedures that suppo
 RS.CO-1.1: Does your unit have policies, standards, and/or procedures that support staff knowing how to respond in the event of a cyber security incident?
 
 : In the event of a cyber-security event, the DLDC system administrators will email sysadmin@lib.uchicago.edu, winadmin@lib.uchicago.edu, and security@uchicago.edu with details.
+
+RS.CO-3.1: Does your unit have policies, standards, and/or procedures that support sharing incident response information only with pre-determined, authorized parties?
+
+: CENTRAL OPTION immediately above.
+
+RS.CO-4.1: Does your unit have policies, standards, and/or procedures that support engaging unit and University stakeholders of impacted systems as part of incident responses?
+
+: The DLDC will engage unit and University stakeholders of impacted systems as part of incident responses.
+
+RS.IM-1.1: Does your unit have policies, standards, and/or procedures that support integrating lessons learned into your incident response process?
+
+: The DLDC integrates lessons learned by reviewing and remediating policies and procedures.

@@ -31,6 +31,9 @@ L1: Formal policy exists. Physical security of DLDC servers. All servers are loc
 : PR.DS-5.1: Does your unit have policies, standards, and/or procedures that support employing protections against data leaks?
 The DLDC adopts the principle of least privilege for the systems it maintains.
 
+: PR.IP-10.1: Does your unit have policies, standards, and/or procedures that support testing your units response and recovery plans?
+Servers are rebuilt from deploy scripts not backups. Backups are only a last resort or for recovering end-user requested files.
+
 : PR.MA-1: To what degree do you maintain technology resources you manage on an appropriate schedule (e.g. well-understood patching scheduled) using industry-standard tools and best practices?
 
 Schedules are kept on an Outlook calendar. That patching is done on the first Friday of every month is documented in the DLDC's GitHub documentation pages.

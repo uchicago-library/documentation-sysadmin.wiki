@@ -3,3 +3,4 @@ This page is being pointed to from [[https://loop.lib.uchicago.edu/departments/i
 System patching is done the first Friday of every month.
 
 All DLDC system administrators have responsibility for detecting cyber security events.
+
